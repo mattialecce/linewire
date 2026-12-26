@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>Linewire 1.5.1</b> · Windows 10 &amp; 11 · 64-bit · 7.6 MB<br>
+  <b>Linewire 1.5.2</b> · Windows 10 &amp; 11 · 64-bit · 7.6 MB<br>
   <a href="#get-connected">Get connected</a> &nbsp;·&nbsp; <a href="#windows">Windows</a> &nbsp;·&nbsp; <a href="https://github.com/mattialecce/linewire/releases/latest">Release notes</a> &nbsp;·&nbsp; <a href="#privacy">Privacy</a> &nbsp;·&nbsp; <a href="#help">Help</a>
 </p>
 
@@ -29,7 +29,7 @@
 
 ## Windows
 
-Choose **Add to Start** to install for your Windows account or **Keep portable** to run from a single file.
+The installed folder includes a quick-start guide, keyboard shortcuts, and links to release notes and GitHub. Choose **Add to Start** to install for your Windows account or **Keep portable** to run from a single file.
 
 <p align="center">
 <a href="art/settings.png"><img src="art/settings.png" width="48%" alt="Minimize to tray in Settings"></a>
