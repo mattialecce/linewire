@@ -3,15 +3,15 @@
 </p>
 <p align="center">
   <a href="https://github.com/mattialecce/linewire/releases/latest/download/Linewire.exe"><img src="art/download.png" width="252" alt="Download Linewire.exe for Windows"></a><br>
-  <b>1.5.4</b> &nbsp; · &nbsp; Windows 10 &amp; 11 x64 &nbsp; · &nbsp; 7.6 MB &nbsp; · &nbsp; Portable or installed
+  <b>1.5.5</b> &nbsp; · &nbsp; Windows 10 &amp; 11 x64 &nbsp; · &nbsp; 7.6 MB &nbsp; · &nbsp; Portable or installed
 </p>
 <p align="center">
-  <a href="#first-chat">First chat</a> &nbsp; · &nbsp; <a href="#themes">Themes</a> &nbsp; · &nbsp; <a href="#windows">Windows</a> &nbsp; · &nbsp; <a href="#privacy">Privacy</a> &nbsp; · &nbsp; <a href="#help">Help</a> &nbsp; · &nbsp; <a href="https://github.com/mattialecce/linewire/releases">Release notes</a>
+  <a href="#first-chat"><img src="art/chat-icon.png" width="23" align="absmiddle" alt=""> <b>First chat</b></a> &nbsp; &nbsp; <a href="#themes"><img src="art/themes-icon.png" width="23" align="absmiddle" alt=""> <b>Themes</b></a> &nbsp; &nbsp; <a href="#privacy"><img src="art/shield-icon.png" width="23" align="absmiddle" alt=""> <b>Privacy</b></a> &nbsp; &nbsp; <a href="#help"><img src="art/help-icon.png" width="23" align="absmiddle" alt=""> <b>Help</b></a>
 </p>
 
 <p align="center">
   Start a room, send a friend your invite and pick their name to talk privately.<br>
-  No sign-up. No browser. Just text.
+  Text only &nbsp; · &nbsp; No sign-up &nbsp; · &nbsp; <a href="https://github.com/mattialecce/linewire/releases/latest">What’s new in 1.5.5</a>
 </p>
 <p align="center">
   <a href="art/chat.png"><img src="art/chat.png" width="620" alt="A verified private conversation between Jamie and Alex in the Web2 theme"></a>
@@ -55,7 +55,7 @@ Choose a look in Settings. Each theme has its own sounds for sending, receiving 
 <b>Close to tray</b>
 <p>Click X to keep hosting in the background. The minus button always minimizes to the taskbar.</p>
 <b>Start in tray with Windows</b>
-<p>Open quietly at sign-in. Your identity stays locked. Both tray options start off.</p>
+<p>Open quietly at sign-in. You stay signed out. Both tray options start off.</p>
 <b>Tray menu</b>
 <p>Right-click for Settings, Mute sounds or Exit. <b>Alt+F4</b> also quits. Quitting as host disconnects everyone.</p>
 </td>
@@ -98,9 +98,14 @@ Exit Linewire first. Remove installed copies through **Windows Settings → Apps
 | Identity and buddies | Saved under your Windows account. Set a PIN and keep your backup file separate from its 12 recovery words. |
 | Network addresses | Internet rooms use iroh relays. Relays see IPs and traffic timing. Direct and LAN connections can expose your IP to the host. |
 
+> [!IMPORTANT]
+> **Back up your identity before erasing data.** In a room, choose **Settings → Back up my identity**. Save the encrypted file and keep its recovery words separately. Your PIN or password alone cannot restore a deleted identity.
+
 A name alone cannot identify your friend. If their safety words change, check with them again before sharing anything private.
 
 ## Help
+
+**Update before contacting support.** Version 1.5.5 replaces the official admin and support keys. Older versions cannot verify the new admin or send tickets to the new inbox.
 
 Press **F1** for signed announcements and **Contact support**. Chat works without GitHub. Support requires GitHub sign-in.
 
@@ -115,6 +120,10 @@ Submit the issue on GitHub. Return to **Contact support** on the same Windows ac
 
 <details>
 <summary>Linewire profile pictures</summary>
+<p align="center">
+  <a href="art/buddy.png"><img src="art/buddy.png" width="128" alt="Blue Linewire buddy with green chat bubble"></a>
+  <a href="art/buddy-clear.png"><img src="art/buddy-clear.png" width="128" alt="Linewire buddy with transparent background"></a>
+</p>
 <p align="center">
   <a href="art/sky.png"><img src="art/sky.png" width="96" alt="Sky blue avatar"></a>
   <a href="art/night.png"><img src="art/night.png" width="96" alt="Midnight avatar"></a>
