@@ -1,81 +1,117 @@
 <p align="center">
-  <img src="art/header.png" width="100%" alt="Linewire — Instant messaging for Windows">
+  <img src="art/masthead.png" width="100%" alt="Linewire — Instant messaging for Windows">
+</p>
+<p align="center">
+  <a href="https://github.com/mattialecce/linewire/releases/latest/download/Linewire.exe"><img src="art/download.png" width="252" alt="Download Linewire.exe for Windows"></a><br>
+  <b>1.5.4</b> &nbsp; · &nbsp; Windows 10 &amp; 11 x64 &nbsp; · &nbsp; 7.6 MB &nbsp; · &nbsp; Portable or installed
+</p>
+<p align="center">
+  <a href="#first-chat">First chat</a> &nbsp; · &nbsp; <a href="#themes">Themes</a> &nbsp; · &nbsp; <a href="#windows">Windows</a> &nbsp; · &nbsp; <a href="#privacy">Privacy</a> &nbsp; · &nbsp; <a href="#help">Help</a> &nbsp; · &nbsp; <a href="https://github.com/mattialecce/linewire/releases">Release notes</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/mattialecce/linewire/releases/latest/download/Linewire.exe"><img src="art/download.png" width="246" alt="Download Linewire for Windows"></a>
+  Start a room, send a friend your invite and pick their name to talk privately.<br>
+  No sign-up. No browser. Just text.
 </p>
-
 <p align="center">
-  <b>Linewire 1.5.3</b> · Windows 10 &amp; 11 · 64-bit · 7.6 MB<br>
-  <a href="#get-connected">Get connected</a> &nbsp;·&nbsp; <a href="#windows">Windows</a> &nbsp;·&nbsp; <a href="https://github.com/mattialecce/linewire/releases/latest">Release notes</a> &nbsp;·&nbsp; <a href="#privacy">Privacy</a> &nbsp;·&nbsp; <a href="#help">Help</a>
+  <a href="art/chat.png"><img src="art/chat.png" width="620" alt="A verified private conversation between Jamie and Alex in the Web2 theme"></a>
 </p>
 
-## Get connected
+## First chat
 
 <table>
 <tr>
-<td width="55%"><img src="art/chat.png" alt="Jamie chatting with Alex in Linewire"></td>
-<td width="45%">
-<b>Host</b>
-<p>Choose a name, start a room and share your invite privately. Keep Linewire open while you chat.</p>
-<b>Join</b>
-<p>Paste your invite and choose a name. You can chat without a GitHub account.</p>
-<b>Verify a buddy</b>
-<p>Click their name, open Safety code and compare all six words on a call. If they match, choose Match &amp; save.</p>
+<td width="48%"><img src="art/join.png" alt="Linewire Join and Host screen"></td>
+<td>
+<b>1 &nbsp; Open Linewire</b>
+<p>Choose <b>Keep portable</b> or <b>Add to Start</b>. Everyone uses the same EXE.</p>
+<b>2 &nbsp; Pick a side</b>
+<p>One person chooses <b>Host</b> and shares the invite privately. Everyone else chooses <b>Join</b> and pastes it.</p>
+<b>3 &nbsp; Check your buddy</b>
+<p>Open <b>Safety code</b>. Compare the six words on a call. If all six match, choose <b>Match &amp; save</b>.</p>
 </td>
 </tr>
 </table>
 
+**Direct messages are end-to-end encrypted.** Everyone in the room can read **Global Chat**, including the host. Anyone with the invite can join until the host ends the room.
+
+## Themes
+
+Choose a look in Settings. Each theme has its own sounds for sending, receiving and catching up in the active chat.
+
+<table>
+<tr><th>Web2</th><th>Retro IM</th></tr>
+<tr><td><a href="art/chat.png"><img src="art/chat.png" alt="Steel blue with rounded bubbles"></a></td><td><a href="art/retro.png"><img src="art/retro.png" alt="Classic gray with square bubbles"></a></td></tr>
+<tr><th>Sage</th><th>Plum</th></tr>
+<tr><td><a href="art/sage.png"><img src="art/sage.png" alt="Sage green"></a></td><td><a href="art/plum.png"><img src="art/plum.png" alt="Plum purple"></a></td></tr>
+</table>
+
 ## Windows
 
-The installed folder includes a quick-start guide, keyboard shortcuts, and links to release notes and GitHub. Choose **Add to Start** to install for your Windows account or **Keep portable** to run from a single file.
-
-<p align="center">
-<a href="art/settings.png"><img src="art/settings.png" width="48%" alt="Close to tray in Settings"></a>
-<a href="art/update.png"><img src="art/update.png" width="48%" alt="Update download showing progress"></a>
-</p>
-
-- **Close to tray** is off by default. Turn it on in Settings and **X** keeps your room open in the background. Click the tray icon to return. Right-click it to exit. The minus button minimizes to the taskbar. **Alt+F4** quits and disconnects everyone if you host.
-- **Updates** download automatically. Click the version in **Settings → Help** for progress. Restart from the sign-in screen or close Linewire to finish. Upgrading from 1.5.0? Open it once more to clean up the previous file.
+<table>
+<tr>
+<td width="48%"><img src="art/settings.png" alt="Settings with independent tray and startup checkboxes"></td>
+<td>
+<b>Close to tray</b>
+<p>Click X to keep hosting in the background. The minus button always minimizes to the taskbar.</p>
+<b>Start in tray with Windows</b>
+<p>Open quietly at sign-in. Your identity stays locked. Both tray options start off.</p>
+<b>Tray menu</b>
+<p>Right-click for Settings, Mute sounds or Exit. <b>Alt+F4</b> also quits. Quitting as host disconnects everyone.</p>
+</td>
+</tr>
+</table>
 
 <details>
-<summary>Uninstall Linewire</summary>
+<summary><b>Shortcuts and message requests</b></summary>
 
-Close Linewire, including any tray windows. Use **Windows Settings → Apps → Installed apps → Linewire → Uninstall**. On Windows 10, choose **Apps &amp; features**.
+| Action | Shortcut |
+| --- | --- |
+| Send a message / start another line | Enter / Shift+Enter |
+| Recall sent text / return to draft | ↑ or ↓ / Esc |
+| Switch conversations | Ctrl+Tab |
+| Search incoming requests | Ctrl+F |
+| Invite a buddy | Ctrl+I |
+| Settings / Help | Ctrl+, / F1 |
 
-The app keeps your identities and buddies by default. Back up your identity before checking **Delete my Linewire data on this PC**. Exported backups stay where you saved them.
-
-For a portable copy, use **Settings → Erase Linewire data on this PC** only if you want to delete your profiles. Then close the app and delete the EXE.
+Enable **Move new senders to Requests** to keep new conversations quiet. Accepting a request allows replies for this session. Verifying and saving a buddy carries over to other rooms. Hosts can right-click a buddy to kick or ban their current identity for the room.
 
 </details>
 
-## Make it yours
+<details>
+<summary><b>Updates and uninstalling</b></summary>
 
-Choose a theme in **Settings**. Sound effects follow your theme, and you can mute them independently.
+Windows may show an unknown publisher warning on first download. This build has no Windows publisher certificate. Use the [official release](https://github.com/mattialecce/linewire/releases/latest). Linewire checks the signature and file hash of updates before installing on exit. Click the version in **Settings → Help** for progress.
 
-<p align="center">
-  <a href="art/sage.png"><img src="art/sage.png" width="32%" alt="Sage theme"></a>
-  <a href="art/plum.png"><img src="art/plum.png" width="32%" alt="Plum theme"></a>
-  <a href="art/retro.png"><img src="art/retro.png" width="32%" alt="Retro IM theme"></a>
-</p>
+Exit Linewire first. Remove installed copies through **Windows Settings → Apps → Installed apps → Linewire**. For a portable copy, turn off startup before deleting the EXE.
+
+**Delete my Linewire data** is optional. Back up your identity first. Exported backups and public GitHub posts remain separate.
+
+</details>
 
 ## Privacy
 
-**Direct messages are end-to-end encrypted.** Global Chat is public to everyone in the room. Keep anything sensitive in a verified direct conversation.
+| What | Where it goes |
+| --- | --- |
+| Private messages | Delivered to the recipient. No server chat history. |
+| Drafts and queued messages | Protected on your PC. Both people must reconnect to the same room profile for delivery. Click × to cancel a queued message. |
+| Identity and buddies | Saved under your Windows account. Set a PIN and keep your backup file separate from its 12 recovery words. |
+| Network addresses | Internet rooms use iroh relays. Relays see IPs and traffic timing. Direct and LAN connections can expose your IP to the host. |
 
-- A familiar name alone does not prove identity. If the safety words change, call your friend before trusting the new identity.
-- Internet rooms use a relay that can see network addresses and traffic timing. Direct and LAN connections can expose your IP to the host.
-- A PIN protects your saved identity on this PC. Back it up in Settings and store the recovery words separately. Queued messages and drafts can remain on the device.
-- The app checks GitHub Releases for updates and verifies each new version before installing it on exit. The first download has no Microsoft publisher certificate. Windows may show an unknown publisher warning.
+A name alone cannot identify your friend. If their safety words change, check with them again before sharing anything private.
 
 ## Help
 
-Press **F1** or choose **Settings → Help**. You can read signed announcements or ask for help outside a room.
+Press **F1** for signed announcements and **Contact support**. Chat works without GitHub. Support requires GitHub sign-in.
 
-**Support uses public GitHub Issues.** Linewire encrypts the question locally before opening GitHub. Posting requires a GitHub account. Your GitHub username, posting time, and encrypted text are public and can be copied permanently. Leave the prefilled title and body unchanged. Never add personal details, PINs, invites, or recovery words.
+<details>
+<summary><b>Before opening a support ticket</b></summary>
 
-Submit the issue on GitHub, then return to **Contact support** on the same Windows account to check for a signed reply. GitHub may take a few minutes to index your issue. You and the person answering can be offline at different times.
+Linewire encrypts your question locally. Your GitHub name, posting time, ticket ID and encrypted message are public and can be copied permanently. Leave the prefilled title and body unchanged. Never add personal information, PINs, invites or recovery words.
+
+Submit the issue on GitHub. Return to **Contact support** on the same Windows account to check for a signed reply. GitHub may take a few minutes to index your issue.
+
+</details>
 
 <details>
 <summary>Linewire profile pictures</summary>
