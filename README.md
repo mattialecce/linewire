@@ -3,7 +3,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/mattialecce/linewire/releases/latest/download/Linewire.exe"><img src="art/download.png" width="252" alt="Download Linewire.exe for Windows"></a><br>
-  <b>1.5.5</b> &nbsp; · &nbsp; Windows 10 &amp; 11 x64 &nbsp; · &nbsp; 7.6 MB &nbsp; · &nbsp; Portable or installed
+  <b>1.5.6</b> &nbsp; · &nbsp; Windows 10 &amp; 11 x64 &nbsp; · &nbsp; 7.7 MB &nbsp; · &nbsp; Portable or installed
 </p>
 <p align="center">
   <a href="#first-chat"><img src="art/chat-icon.png" width="23" align="absmiddle" alt=""> <b>First chat</b></a> &nbsp; &nbsp; <a href="#themes"><img src="art/themes-icon.png" width="23" align="absmiddle" alt=""> <b>Themes</b></a> &nbsp; &nbsp; <a href="#privacy"><img src="art/shield-icon.png" width="23" align="absmiddle" alt=""> <b>Privacy</b></a> &nbsp; &nbsp; <a href="#help"><img src="art/help-icon.png" width="23" align="absmiddle" alt=""> <b>Help</b></a>
@@ -11,7 +11,7 @@
 
 <p align="center">
   Start a room, send a friend your invite and pick their name to talk privately.<br>
-  Text only &nbsp; · &nbsp; No sign-up &nbsp; · &nbsp; <a href="https://github.com/mattialecce/linewire/releases/latest">What’s new in 1.5.5</a>
+  Text only &nbsp; · &nbsp; No sign-up &nbsp; · &nbsp; <a href="https://github.com/mattialecce/linewire/releases/latest">What’s new in 1.5.6</a>
 </p>
 <p align="center">
   <a href="art/chat.png"><img src="art/chat.png" width="620" alt="A verified private conversation between Jamie and Alex in the Web2 theme"></a>
@@ -37,7 +37,7 @@
 
 ## Themes
 
-Choose a look in Settings. Each theme has its own sounds for sending, receiving and catching up in the active chat.
+Choose a look in Settings. Each theme has its own sounds for sending, receiving, active chats and announcements.
 
 <table>
 <tr><th>Web2</th><th>Retro IM</th></tr>
@@ -105,9 +105,15 @@ A name alone cannot identify your friend. If their safety words change, check wi
 
 ## Help
 
-**Update before contacting support.** Version 1.5.5 replaces the official admin and support keys. Older versions cannot verify the new admin or send tickets to the new inbox.
+**Update before contacting support.** Version 1.5.5 replaced the official admin and support keys. Older versions cannot verify the new admin or send tickets to the new inbox.
 
-Press **F1** for signed announcements and **Contact support**. Chat works without GitHub. Support requires GitHub sign-in.
+The verified **linewire** account keeps the last 100 signed posts with local timestamps. Look for its envelope at sign-in or in the buddy list. It only appears when there is a post. Linewire checks GitHub at launch and every five minutes. GitHub sees your IP and request timing. The app remembers the last post you opened on this Windows account.
+
+Choose **View full** to see complete links. Linewire asks before opening a website. Long messages in Global Chat and ordinary private chats have a **… more** button.
+
+<p align="center"><img src="art/announcements.png" width="620" alt="Example of three signed posts with local times and an update link"><br><sub>Example announcements in the web2 theme</sub></p>
+
+Press **F1** for **Contact support**. Chat works without GitHub. Support requires GitHub sign-in.
 
 <details>
 <summary><b>Before opening a support ticket</b></summary>
