@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>Linewire 1.5.2</b> · Windows 10 &amp; 11 · 64-bit · 7.6 MB<br>
+  <b>Linewire 1.5.3</b> · Windows 10 &amp; 11 · 64-bit · 7.6 MB<br>
   <a href="#get-connected">Get connected</a> &nbsp;·&nbsp; <a href="#windows">Windows</a> &nbsp;·&nbsp; <a href="https://github.com/mattialecce/linewire/releases/latest">Release notes</a> &nbsp;·&nbsp; <a href="#privacy">Privacy</a> &nbsp;·&nbsp; <a href="#help">Help</a>
 </p>
 
@@ -32,11 +32,11 @@
 The installed folder includes a quick-start guide, keyboard shortcuts, and links to release notes and GitHub. Choose **Add to Start** to install for your Windows account or **Keep portable** to run from a single file.
 
 <p align="center">
-<a href="art/settings.png"><img src="art/settings.png" width="48%" alt="Minimize to tray in Settings"></a>
+<a href="art/settings.png"><img src="art/settings.png" width="48%" alt="Close to tray in Settings"></a>
 <a href="art/update.png"><img src="art/update.png" width="48%" alt="Update download showing progress"></a>
 </p>
 
-- **Minimize to tray** is optional. Enable it in Settings to keep a room open in the background. Click the tray icon to return. Closing the host window or choosing **Exit** disconnects everyone.
+- **Close to tray** is off by default. Turn it on in Settings and **X** keeps your room open in the background. Click the tray icon to return. Right-click it to exit. The minus button minimizes to the taskbar. **Alt+F4** quits and disconnects everyone if you host.
 - **Updates** download automatically. Click the version in **Settings → Help** for progress. Restart from the sign-in screen or close Linewire to finish. Upgrading from 1.5.0? Open it once more to clean up the previous file.
 
 <details>
