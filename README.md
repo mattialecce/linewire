@@ -3,7 +3,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/mattialecce/linewire/releases/latest/download/Linewire.exe"><img src="art/download.png" width="252" alt="Download Linewire.exe for Windows"></a><br>
-  <b>1.5.8</b> &nbsp; · &nbsp; Windows 10 &amp; 11 x64 &nbsp; · &nbsp; 7.7 MB &nbsp; · &nbsp; Portable or installed
+  <b>1.5.9</b> &nbsp; · &nbsp; Windows 10 &amp; 11 x64 &nbsp; · &nbsp; 7.7 MB &nbsp; · &nbsp; Portable or installed
 </p>
 <p align="center">
   <a href="#first-chat"><img src="art/chat-icon.png" width="23" align="absmiddle" alt=""> <b>First chat</b></a> &nbsp; &nbsp; <a href="#themes"><img src="art/themes-icon.png" width="23" align="absmiddle" alt=""> <b>Themes</b></a> &nbsp; &nbsp; <a href="#privacy"><img src="art/shield-icon.png" width="23" align="absmiddle" alt=""> <b>Privacy</b></a> &nbsp; &nbsp; <a href="#help"><img src="art/help-icon.png" width="23" align="absmiddle" alt=""> <b>Help</b></a>
@@ -11,7 +11,7 @@
 
 <p align="center">
   <b>One Windows app for you and your friends.</b> Host a room or join with an invite.<br>
-  Text only &nbsp; · &nbsp; No sign-up &nbsp; · &nbsp; <a href="https://github.com/mattialecce/linewire/releases/latest">What’s new in 1.5.8</a>
+  Text only &nbsp; · &nbsp; No sign-up &nbsp; · &nbsp; <a href="https://github.com/mattialecce/linewire/releases/latest">What’s new in 1.5.9</a>
 </p>
 <p align="center">
   <a href="art/chat.png"><img src="art/chat.png" width="620" alt="A verified private conversation between Jamie and Alex in the Web2 theme"></a>
@@ -105,11 +105,11 @@ The host forwards private messages and can see who is talking to whom. Compare t
 | --- | --- |
 | Private messages | Delivered to the recipient. No server chat history. |
 | Drafts and queued messages | Protected on your PC. Both people must reconnect to the same room profile for delivery. Click × to cancel a queued message. |
-| Identity and buddies | Saved under your Windows account. Set a PIN and keep your backup file separate from its 12 recovery words. |
+| Identity and buddies | Saved under your Windows account. Set a PIN and save your encrypted backup. Keep its password or 12 words separately. |
 | Network addresses | Internet rooms use iroh relays. Relays see IPs and traffic timing. Direct and LAN connections can expose your IP to the host. |
 
 > [!IMPORTANT]
-> **Back up your identity before erasing data.** In a room, choose **Settings → Back up my identity**. Save the encrypted file and keep its recovery words separately. Your PIN or password alone cannot restore a deleted identity.
+> **Back up your identity before erasing data.** In a room, choose **Settings → Back up my identity**. Choose a password or 12 recovery words. Keep the saved file and its password or words in separate safe places. Linewire reopens the file to check it. Your sign-in PIN alone cannot restore an identity.
 
 If the safety words change, call your friend before accepting a new identity. A matching name is never enough.
 
@@ -154,7 +154,7 @@ It is waiting on your PC. Reconnect with the same buddy and room identity to sen
 
 ## Help
 
-**Update before contacting support.** Version 1.5.5 replaced the official admin and support keys. Older versions cannot verify the new admin or send tickets to the new inbox.
+**Update before contacting support.** Version 1.5.9 replaces the admin and support keys. Update before verifying admin, reading new announcements or opening a new ticket. If you had a question for the previous inbox, send it again from the current version.
 
 Press **F1** for **Contact support**. Chat works without GitHub. Support requires GitHub sign-in.
 
