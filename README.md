@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="art/banner.png" width="100%" alt="Linewire — Private messaging for Windows">
+  <img src="art/header.png" width="100%" alt="Linewire — Instant messaging for Windows">
 </p>
 
 <p align="center">
@@ -7,21 +7,48 @@
 </p>
 
 <p align="center">
-  Windows 10 &amp; 11 · 64-bit · 7.5 MB<br>
-  <a href="https://github.com/mattialecce/linewire/releases/latest">Release notes &amp; checksum</a> &nbsp;·&nbsp; <a href="#privacy">Privacy</a> &nbsp;·&nbsp; <a href="#help">Help</a>
+  <b>Linewire 1.5.1</b> · Windows 10 &amp; 11 · 64-bit · 7.6 MB<br>
+  <a href="#get-connected">Get connected</a> &nbsp;·&nbsp; <a href="#windows">Windows</a> &nbsp;·&nbsp; <a href="https://github.com/mattialecce/linewire/releases/latest">Release notes</a> &nbsp;·&nbsp; <a href="#privacy">Privacy</a> &nbsp;·&nbsp; <a href="#help">Help</a>
 </p>
+
+## Get connected
+
+<table>
+<tr>
+<td width="55%"><img src="art/chat.png" alt="Jamie chatting with Alex in Linewire"></td>
+<td width="45%">
+<b>Host</b>
+<p>Choose a name, start a room and share your invite privately. Keep Linewire open while you chat.</p>
+<b>Join</b>
+<p>Paste your invite and choose a name. You can chat without a GitHub account.</p>
+<b>Verify a buddy</b>
+<p>Click their name, open Safety code and compare all six words on a call. If they match, choose Match &amp; save.</p>
+</td>
+</tr>
+</table>
+
+## Windows
+
+Choose **Add to Start** to install for your Windows account or **Keep portable** to run from a single file.
 
 <p align="center">
-  <img src="art/chat.png" width="620" alt="Jamie and Alex planning a game in a verified private conversation">
+<a href="art/settings.png"><img src="art/settings.png" width="48%" alt="Minimize to tray in Settings"></a>
+<a href="art/update.png"><img src="art/update.png" width="48%" alt="Update download showing progress"></a>
 </p>
 
-## Start a conversation
+- **Minimize to tray** is optional. Enable it in Settings to keep a room open in the background. Click the tray icon to return. Closing the host window or choosing **Exit** disconnects everyone.
+- **Updates** download automatically. Click the version in **Settings → Help** for progress. Restart from the sign-in screen or close Linewire to finish. Upgrading from 1.5.0? Open it once more to clean up the previous file.
 
-1. **Open Linewire.** Choose **Add to Start** for a Windows shortcut or **Keep portable** to run from the file.
-2. **Bring a friend.** Choose **Host**, enter your name and share the invite privately. Your friend chooses **Join** and pastes it in.
-3. **Pick a buddy.** Click their name and compare all six words under **Safety code** on a call. If they match, choose **Match & save**.
+<details>
+<summary>Uninstall Linewire</summary>
 
-The host ends the room for everyone by closing Linewire. Hosting an internet room requires an internet connection and a reachable relay. No GitHub account is needed to chat.
+Close Linewire, including any tray windows. Use **Windows Settings → Apps → Installed apps → Linewire → Uninstall**. On Windows 10, choose **Apps &amp; features**.
+
+The app keeps your identities and buddies by default. Back up your identity before checking **Delete my Linewire data on this PC**. Exported backups stay where you saved them.
+
+For a portable copy, use **Settings → Erase Linewire data on this PC** only if you want to delete your profiles. Then close the app and delete the EXE.
+
+</details>
 
 ## Make it yours
 
