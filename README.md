@@ -3,18 +3,22 @@
 </p>
 <p align="center">
   <a href="https://github.com/mattialecce/linewire/releases/latest/download/Linewire.exe"><img src="art/download.png" width="252" alt="Download Linewire.exe for Windows"></a><br>
-  <b>1.5.6</b> &nbsp; · &nbsp; Windows 10 &amp; 11 x64 &nbsp; · &nbsp; 7.7 MB &nbsp; · &nbsp; Portable or installed
+  <b>1.5.7</b> &nbsp; · &nbsp; Windows 10 &amp; 11 x64 &nbsp; · &nbsp; 7.7 MB &nbsp; · &nbsp; Portable or installed
 </p>
 <p align="center">
   <a href="#first-chat"><img src="art/chat-icon.png" width="23" align="absmiddle" alt=""> <b>First chat</b></a> &nbsp; &nbsp; <a href="#themes"><img src="art/themes-icon.png" width="23" align="absmiddle" alt=""> <b>Themes</b></a> &nbsp; &nbsp; <a href="#privacy"><img src="art/shield-icon.png" width="23" align="absmiddle" alt=""> <b>Privacy</b></a> &nbsp; &nbsp; <a href="#help"><img src="art/help-icon.png" width="23" align="absmiddle" alt=""> <b>Help</b></a>
 </p>
 
 <p align="center">
-  Start a room, send a friend your invite and pick their name to talk privately.<br>
-  Text only &nbsp; · &nbsp; No sign-up &nbsp; · &nbsp; <a href="https://github.com/mattialecce/linewire/releases/latest">What’s new in 1.5.6</a>
+  <b>One Windows app for you and your friends.</b> Host a room or join with an invite.<br>
+  Text only &nbsp; · &nbsp; No sign-up &nbsp; · &nbsp; <a href="https://github.com/mattialecce/linewire/releases/latest">What’s new in 1.5.7</a>
 </p>
 <p align="center">
   <a href="art/chat.png"><img src="art/chat.png" width="620" alt="A verified private conversation between Jamie and Alex in the Web2 theme"></a>
+</p>
+
+<p align="center">
+  <a href="#windows">Tray &amp; shortcuts</a> &nbsp; · &nbsp; <a href="#announcements">Announcements</a> &nbsp; · &nbsp; <a href="#troubleshooting">Troubleshooting</a>
 </p>
 
 ## First chat
@@ -33,11 +37,11 @@
 </tr>
 </table>
 
-**Direct messages are end-to-end encrypted.** Everyone in the room can read **Global Chat**, including the host. Anyone with the invite can join until the host ends the room.
+**Direct messages are end-to-end encrypted.** Everyone in the room can read **Global Chat**, including the host. Treat the invite like a key. The room closes for everyone when the host quits.
 
 ## Themes
 
-Choose a look in Settings. Each theme has its own sounds for sending, receiving, active chats and announcements.
+Choose a theme in **Settings**. Each has its own send, receive, active-chat and announcement sounds. Click any screenshot for the full-size view.
 
 <table>
 <tr><th>Web2</th><th>Retro IM</th></tr>
@@ -74,6 +78,8 @@ Choose a look in Settings. Each theme has its own sounds for sending, receiving,
 | Invite a buddy | Ctrl+I |
 | Settings / Help | Ctrl+, / F1 |
 
+Long messages fold after four lines in Global Chat and six in ordinary DMs. Select **… more** to read the rest.
+
 Enable **Move new senders to Requests** to keep new conversations quiet. Accepting a request allows replies for this session. Verifying and saving a buddy carries over to other rooms. Hosts can right-click a buddy to kick or ban their current identity for the room.
 
 </details>
@@ -91,6 +97,10 @@ Exit Linewire first. Remove installed copies through **Windows Settings → Apps
 
 ## Privacy
 
+<p align="center"><img src="art/relay-path.png" width="100%" alt="In an Internet room your PC encrypts a direct message. A relay forwards it and sees connections and timing. Your buddy decrypts it."></p>
+
+The host forwards private messages and can see who is talking to whom. Compare the six words with your friend before sharing anything sensitive. **Global Chat is public to the room** and uses a different path from encrypted DMs.
+
 | What | Where it goes |
 | --- | --- |
 | Private messages | Delivered to the recipient. No server chat history. |
@@ -101,17 +111,50 @@ Exit Linewire first. Remove installed copies through **Windows Settings → Apps
 > [!IMPORTANT]
 > **Back up your identity before erasing data.** In a room, choose **Settings → Back up my identity**. Save the encrypted file and keep its recovery words separately. Your PIN or password alone cannot restore a deleted identity.
 
-A name alone cannot identify your friend. If their safety words change, check with them again before sharing anything private.
+If the safety words change, call your friend before accepting a new identity. A matching name is never enough.
+
+## Announcements
+
+<table><tr>
+<td width="58%"><a href="art/announcements.png"><img src="art/announcements.png" alt="Example history with three signed announcements"></a></td>
+<td>
+<b>From the official linewire account</b>
+<p>When there’s news, look for the envelope at sign-in or the <b>linewire</b> conversation. Posts are signed and read-only. Times use your local clock.</p>
+<p>Select <b>View full</b> for the full web address. You decide whether to open it. Links in ordinary chats stay plain text.</p>
+<sub>Illustrated with sample posts.</sub>
+</td></tr></table>
+
+<details>
+<summary>How the feed works</summary>
+
+Linewire checks GitHub at launch and every five minutes for up to 100 signed posts. GitHub sees your IP and request timing. Your Windows profile remembers the last post you opened and the last alert you received. The feed is public. It does not contain room messages.
+
+</details>
+
+## Troubleshooting
+
+<details>
+<summary><b>My friend can’t join</b></summary>
+
+Make sure the host hasn’t quit. Ask for a fresh invite. On both PCs, run <b>Settings → Test on this PC</b> from the welcome screen. The test checks this machine. A school or work network can still block Internet rooms.
+
+</details>
+<details>
+<summary><b>I closed the window. Why is my room still running?</b></summary>
+
+If Close to tray is on, right-click Linewire near the Windows clock and choose <b>End room and exit</b>. You can also press <b>Alt+F4</b> in the app.
+
+</details>
+<details>
+<summary><b>My message is queued</b></summary>
+
+It is waiting on your PC. Reconnect with the same buddy and room identity to send it, or use the small × to cancel. A queued message has not reached your buddy.
+
+</details>
 
 ## Help
 
 **Update before contacting support.** Version 1.5.5 replaced the official admin and support keys. Older versions cannot verify the new admin or send tickets to the new inbox.
-
-The verified **linewire** account keeps the last 100 signed posts with local timestamps. Look for its envelope at sign-in or in the buddy list. It only appears when there is a post. Linewire checks GitHub at launch and every five minutes. GitHub sees your IP and request timing. The app remembers the last post you opened on this Windows account.
-
-Choose **View full** to see complete links. Linewire asks before opening a website. Long messages in Global Chat and ordinary private chats have a **… more** button.
-
-<p align="center"><img src="art/announcements.png" width="620" alt="Example of three signed posts with local times and an update link"><br><sub>Example announcements in the web2 theme</sub></p>
 
 Press **F1** for **Contact support**. Chat works without GitHub. Support requires GitHub sign-in.
 
