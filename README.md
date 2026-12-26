@@ -3,7 +3,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/mattialecce/linewire/releases/latest/download/Linewire.exe"><img src="art/download.png" width="252" alt="Download Linewire.exe for Windows"></a><br>
-  <b>1.5.7</b> &nbsp; · &nbsp; Windows 10 &amp; 11 x64 &nbsp; · &nbsp; 7.7 MB &nbsp; · &nbsp; Portable or installed
+  <b>1.5.8</b> &nbsp; · &nbsp; Windows 10 &amp; 11 x64 &nbsp; · &nbsp; 7.7 MB &nbsp; · &nbsp; Portable or installed
 </p>
 <p align="center">
   <a href="#first-chat"><img src="art/chat-icon.png" width="23" align="absmiddle" alt=""> <b>First chat</b></a> &nbsp; &nbsp; <a href="#themes"><img src="art/themes-icon.png" width="23" align="absmiddle" alt=""> <b>Themes</b></a> &nbsp; &nbsp; <a href="#privacy"><img src="art/shield-icon.png" width="23" align="absmiddle" alt=""> <b>Privacy</b></a> &nbsp; &nbsp; <a href="#help"><img src="art/help-icon.png" width="23" align="absmiddle" alt=""> <b>Help</b></a>
@@ -11,7 +11,7 @@
 
 <p align="center">
   <b>One Windows app for you and your friends.</b> Host a room or join with an invite.<br>
-  Text only &nbsp; · &nbsp; No sign-up &nbsp; · &nbsp; <a href="https://github.com/mattialecce/linewire/releases/latest">What’s new in 1.5.7</a>
+  Text only &nbsp; · &nbsp; No sign-up &nbsp; · &nbsp; <a href="https://github.com/mattialecce/linewire/releases/latest">What’s new in 1.5.8</a>
 </p>
 <p align="center">
   <a href="art/chat.png"><img src="art/chat.png" width="620" alt="A verified private conversation between Jamie and Alex in the Web2 theme"></a>
@@ -119,7 +119,7 @@ If the safety words change, call your friend before accepting a new identity. A 
 <td width="58%"><a href="art/announcements.png"><img src="art/announcements.png" alt="Example history with three signed announcements"></a></td>
 <td>
 <b>From the official linewire account</b>
-<p>When there’s news, look for the envelope at sign-in or the <b>linewire</b> conversation. Posts are signed and read-only. Times use your local clock.</p>
+<p>When there’s news, look for the envelope at sign-in or the <b>linewire</b> conversation. Posts are signed and read-only. Times use your local clock. A bright <b>New</b> label flags unread announcements.</p>
 <p>Select <b>View full</b> for the full web address. You decide whether to open it. Links in ordinary chats stay plain text.</p>
 <sub>Illustrated with sample posts.</sub>
 </td></tr></table>
@@ -127,7 +127,7 @@ If the safety words change, call your friend before accepting a new identity. A 
 <details>
 <summary>How the feed works</summary>
 
-Linewire checks GitHub at launch and every five minutes for up to 100 signed posts. GitHub sees your IP and request timing. Your Windows profile remembers the last post you opened and the last alert you received. The feed is public. It does not contain room messages.
+Linewire checks GitHub at launch and about every 30 seconds for up to 100 signed posts. GitHub sees your IP and request timing. Each identity on your PC has its own read status. Opening a post on the welcome screen never clears another identity’s New badge. An existing announcement may be marked new once after upgrading. Offline clients and GitHub caching can delay delivery. The feed is public. It does not contain room messages.
 
 </details>
 
