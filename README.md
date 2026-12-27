@@ -3,18 +3,18 @@
 </p>
 <p align="center">
   <a href="https://github.com/mattialecce/linewire/releases/latest/download/Linewire.exe"><img src="art/download.png" width="252" alt="Download Linewire.exe for Windows"></a><br>
-  <b>1.5.9</b> &nbsp; · &nbsp; Windows 10 &amp; 11 x64 &nbsp; · &nbsp; 7.7 MB &nbsp; · &nbsp; Portable or installed
+  <b>2.2.0</b> &nbsp; · &nbsp; Windows 10 &amp; 11 x64 &nbsp; · &nbsp; 8.5 MB &nbsp; · &nbsp; Portable or installed
 </p>
 <p align="center">
   <a href="#first-chat"><img src="art/chat-icon.png" width="23" align="absmiddle" alt=""> <b>First chat</b></a> &nbsp; &nbsp; <a href="#themes"><img src="art/themes-icon.png" width="23" align="absmiddle" alt=""> <b>Themes</b></a> &nbsp; &nbsp; <a href="#privacy"><img src="art/shield-icon.png" width="23" align="absmiddle" alt=""> <b>Privacy</b></a> &nbsp; &nbsp; <a href="#help"><img src="art/help-icon.png" width="23" align="absmiddle" alt=""> <b>Help</b></a>
 </p>
 
 <p align="center">
-  <b>One Windows app for you and your friends.</b> Host a room or join with an invite.<br>
-  Text only &nbsp; · &nbsp; No sign-up &nbsp; · &nbsp; <a href="https://github.com/mattialecce/linewire/releases/latest">What’s new in 1.5.9</a>
+  <b>Find friends by name in World.</b> Start a group or open a private room with an invite.<br>
+  Text only &nbsp; · &nbsp; No email required &nbsp; · &nbsp; <a href="https://github.com/mattialecce/linewire/releases/latest">What’s new in 2.2.0</a>
 </p>
 <p align="center">
-  <a href="art/chat.png"><img src="art/chat.png" width="620" alt="A verified private conversation between Jamie and Alex in the Web2 theme"></a>
+  <a href="art/world-chat.png"><img src="art/world-chat.png" width="620" alt="A live group conversation in World"></a>
 </p>
 
 <p align="center">
@@ -25,19 +25,21 @@
 
 <table>
 <tr>
-<td width="48%"><img src="art/join.png" alt="Linewire Join and Host screen"></td>
+<td width="48%"><img src="art/world-home.png" alt="Linewire World home screen"></td>
 <td>
 <b>1 &nbsp; Open Linewire</b>
 <p>Choose <b>Keep portable</b> or <b>Add to Start</b>. Everyone uses the same EXE.</p>
-<b>2 &nbsp; Pick a side</b>
-<p>One person chooses <b>Host</b> and shares the invite privately. Everyone else chooses <b>Join</b> and pastes it.</p>
-<b>3 &nbsp; Check your buddy</b>
-<p>Open <b>Safety code</b>. Compare the six words on a call. If all six match, choose <b>Match &amp; save</b>.</p>
+<b>2 &nbsp; Sign in to World</b>
+<p>Choose a name. The first sign-in claims it. Everyone online can see your name. Press <b>Ctrl+K</b> to find a friend or <b>Ctrl+N</b> to start a group.</p>
+<b>3 &nbsp; Check your friend’s identity</b>
+<p>Compare the six <b>Safety code</b> words on a call. If all six match, choose <b>Match &amp; save</b>.</p>
 </td>
 </tr>
 </table>
 
-**Direct messages are end-to-end encrypted.** Everyone in the room can read **Global Chat**, including the host. Treat the invite like a key. The room closes for everyone when the host quits.
+**Direct and group messages are end-to-end encrypted.** Both people must be online. **Global Chat is public.** World currently supports 64 people plus one operator.
+
+**Upgrading from 1.5.9?** Choose **Private rooms** before signing in to find Host and Join. Private room names are separate from World reservations. A temporary room closes when the host quits. Anyone with a shared room invite can reopen it, so keep it private.
 
 ## Themes
 
@@ -45,7 +47,7 @@ Choose a theme in **Settings**. Each has its own send, receive, active-chat and 
 
 <table>
 <tr><th>Web2</th><th>Retro IM</th></tr>
-<tr><td><a href="art/chat.png"><img src="art/chat.png" alt="Steel blue with rounded bubbles"></a></td><td><a href="art/retro.png"><img src="art/retro.png" alt="Classic gray with square bubbles"></a></td></tr>
+<tr><td><a href="art/world-chat.png"><img src="art/world-chat.png" alt="Steel blue with rounded bubbles"></a></td><td><a href="art/retro.png"><img src="art/retro.png" alt="Classic gray with square bubbles"></a></td></tr>
 <tr><th>Sage</th><th>Plum</th></tr>
 <tr><td><a href="art/sage.png"><img src="art/sage.png" alt="Sage green"></a></td><td><a href="art/plum.png"><img src="art/plum.png" alt="Plum purple"></a></td></tr>
 </table>
@@ -61,7 +63,7 @@ Choose a theme in **Settings**. Each has its own send, receive, active-chat and 
 <b>Start in tray with Windows</b>
 <p>Open quietly at sign-in. You stay signed out. Both tray options start off.</p>
 <b>Tray menu</b>
-<p>Right-click for Settings, Mute sounds or Exit. <b>Alt+F4</b> also quits. Quitting as host disconnects everyone.</p>
+<p>Right-click for Settings, Mute sounds or Exit. <b>Alt+F4</b> also quits. Quitting as host closes a temporary room.</p>
 </td>
 </tr>
 </table>
@@ -75,12 +77,14 @@ Choose a theme in **Settings**. Each has its own send, receive, active-chat and 
 | Recall sent text / return to draft | ↑ or ↓ / Esc |
 | Switch conversations | Ctrl+Tab |
 | Search incoming requests | Ctrl+F |
-| Invite a buddy | Ctrl+I |
+| Find a friend / start a group | Ctrl+K / Ctrl+N |
+| Search this conversation | Ctrl+Shift+F |
+| Invite a buddy in private rooms | Ctrl+I |
 | Settings / Help | Ctrl+, / F1 |
 
 Long messages fold after four lines in Global Chat and six in ordinary DMs. Select **… more** to read the rest.
 
-Enable **Move new senders to Requests** to keep new conversations quiet. Accepting a request allows replies for this session. Verifying and saving a buddy carries over to other rooms. Hosts can right-click a buddy to kick or ban their current identity for the room.
+Enable **Send new contacts to Requests** to keep new conversations quiet. Accepting a request allows replies for this session. Verifying and saving a buddy carries over to other rooms. Hosts can right-click a buddy to kick or ban their current identity for the room.
 
 </details>
 
@@ -99,17 +103,17 @@ Exit Linewire first. Remove installed copies through **Windows Settings → Apps
 
 <p align="center"><img src="art/relay-path.png" width="100%" alt="In an Internet room your PC encrypts a direct message. A relay forwards it and sees connections and timing. Your buddy decrypts it."></p>
 
-The host forwards private messages and can see who is talking to whom. Compare the six words with your friend before sharing anything sensitive. **Global Chat is public to the room** and uses a different path from encrypted DMs.
+World runs on Cloudflare. The service processes network addresses, traffic timing, sizes and destinations. Other World users can see your handle and public keys. The service does not send them your IP address. Linewire has not had an independent security audit.
 
 | What | Where it goes |
 | --- | --- |
-| Private messages | Delivered to the recipient. No server chat history. |
-| Drafts and queued messages | Protected on your PC. Both people must reconnect to the same room profile for delivery. Click × to cancel a queued message. |
-| Identity and buddies | Saved under your Windows account. Set a PIN and save your encrypted backup. Keep its password or 12 words separately. |
-| Network addresses | Internet rooms use iroh relays. Relays see IPs and traffic timing. Direct and LAN connections can expose your IP to the host. |
+| World chat | No server chat history. Sign out to clear messages and drafts. Recipients can keep copies. |
+| World names | The service keeps handle and public key bindings, bans and the last active UTC day. Admin can release offline names. A replacement gets a different identity. |
+| Identity and buddies | Windows protects local keys and saved contacts. A checkmark identifies an official profile. Only admin has World moderation tools. |
+| Private rooms | Room hosts can see routing metadata. Relays see IPs and timing. Direct and LAN connections expose your IP to the host. Drafts and queued messages can persist on your PC. |
 
 > [!IMPORTANT]
-> **Back up your identity before erasing data.** In a room, choose **Settings → Back up my identity**. Choose a password or 12 recovery words. Keep the saved file and its password or words in separate safe places. Linewire reopens the file to check it. Your sign-in PIN alone cannot restore an identity.
+> **Back up your identity before erasing data.** Choose **Settings → Back up identity**. Choose a password or 12 recovery words. Keep the saved file and its password or words in separate safe places. Linewire reopens the file to check it. Your sign-in PIN alone cannot restore an identity.
 
 If the safety words change, call your friend before accepting a new identity. A matching name is never enough.
 
@@ -136,7 +140,7 @@ Linewire checks GitHub at launch and about every 30 seconds for up to 100 signed
 <details>
 <summary><b>My friend can’t join</b></summary>
 
-Make sure the host hasn’t quit. Ask for a fresh invite. On both PCs, run <b>Settings → Test on this PC</b> from the welcome screen. The test checks this machine. A school or work network can still block Internet rooms.
+For World, check that you’re both online and using the latest version. For temporary rooms, make sure the host hasn’t quit. Ask for a fresh invite. On both PCs, run <b>Settings → Test on this PC</b> from the welcome screen. The test checks this machine. A school or work network can still block Internet rooms.
 
 </details>
 <details>
@@ -148,13 +152,11 @@ If Close to tray is on, right-click Linewire near the Windows clock and choose <
 <details>
 <summary><b>My message is queued</b></summary>
 
-It is waiting on your PC. Reconnect with the same buddy and room identity to send it, or use the small × to cancel. A queued message has not reached your buddy.
+This applies to private rooms. The message is waiting on your PC. Reconnect with the same buddy and room identity to send it, or use the small × to cancel. A queued message has not reached your buddy.
 
 </details>
 
 ## Help
-
-**Update before contacting support.** Version 1.5.9 replaces the admin and support keys. Update before verifying admin, reading new announcements or opening a new ticket. If you had a question for the previous inbox, send it again from the current version.
 
 Press **F1** for **Contact support**. Chat works without GitHub. Support requires GitHub sign-in.
 
